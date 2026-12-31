@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://manuelereani.com/sitemap.xml

@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://manuelereani.com/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/manuele.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/hive.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/sapiomatic.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/profile.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://manuelereani.com/publications/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://manuelereani.com/talks/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/cgu.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/ceii.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/invite-2026-03-27.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/ceii25.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/invite-2025-11-27.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/klic.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/invite-2025-10-15.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/hive.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/invite-2025-09-25.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://manuelereani.com/media/seminar.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://manuelereani.com/watch/reel/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://manuelereani.com/media/hive.webp</video:thumbnail_loc>
+      <video:title>Reading the evidence</video:title>
+      <video:description>Watch Manuele Reani’s silent research showreel on visual attention and probability, with footage from a Sapiomatic seminar in Hong Kong.</video:description>
+      <video:content_loc>https://manuelereani.com/media/reel.mp4</video:content_loc>
+      <video:duration>24</video:duration>
+      <video:publication_date>2026-12-25T12:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://manuelereani.com/">Manuele Reani</video:uploader>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://manuelereani.com/watch/seminar/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://manuelereani.com/media/seminar.webp</video:thumbnail_loc>
+      <video:title>Introducing AI for small businesses</video:title>
+      <video:description>In this Sapiomatic seminar at The Hive in Hong Kong, Manuele Reani introduces the history of AI and its role in business integration and automation.</video:description>
+      <video:content_loc>https://manuelereani.com/media/seminar.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-25T12:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://manuelereani.com/">Manuele Reani</video:uploader>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://manuelereani.com/watch/jobmarket/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://manuelereani.com/media/jobmarket.webp</video:thumbnail_loc>
+      <video:title>Will AI take most jobs?</video:title>
+      <video:description>Will AI replace jobs or change the tasks people do? Manuele Reani answers in this short, captioned excerpt from a Sapiomatic interview.</video:description>
+      <video:content_loc>https://manuelereani.com/media/jobmarket.mp4</video:content_loc>
+      <video:duration>19</video:duration>
+      <video:publication_date>2026-12-25T12:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://manuelereani.com/">Manuele Reani</video:uploader>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://manuelereani.com/watch/jobtransformation/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://manuelereani.com/media/jobtransformation.webp</video:thumbnail_loc>
+      <video:title>Which jobs are changing?</video:title>
+      <video:description>Manuele Reani discusses how AI could affect writing, law and accounting, and what roles may emerge in AI training and product management.</video:description>
+      <video:content_loc>https://manuelereani.com/media/jobtransformation.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-25T12:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://manuelereani.com/">Manuele Reani</video:uploader>
+    </video:video>
+  </url>
+</urlset>
