@@ -145,7 +145,7 @@ function size() {
   c.width = Math.round(w*dpr);
   c.height = Math.round(h*dpr);
   ctx.setTransform(c.width/w,0,0,c.height/h,0,0);
-  mobile = w <= 670;
+  mobile = matchMedia('(max-width:670px)').matches;
   W = Math.min(w,1750);
   H = mobile ? Math.min(510,Math.max(335,w)) : h;
   left = (w-W)/2;
@@ -153,12 +153,15 @@ function size() {
   grid = buildGrid(mobile ? 0 : fade-4/W, mobile ? 1 : 1.021);
   gradient = ctx.createLinearGradient(left,0,left+W,0);
   const stops = mobile
-    ? [[0,.89],[.21,.84],[.36,.27],[.46,.04],[.65,.03],[.83,.72],[1,1]]
+    ? [[0,.89],[.21,.84],[.36,.27],[.45,0],[.65,0],[.83,.72],[1,1]]
     : [[0,0],[fade,0],[Math.max(.445,Math.min(.535,460/w)),.38],
-       [.56,.9],[.61,.4],[.70,0],[.79,.04],[.885,.8],[1,.99]];
+       [.56,.9],[.61,.4],[.68,0],[.795,0],[.885,.8],[1,.99]];
   for (const [x,a] of stops) gradient.addColorStop(x,'rgba(202,255,94,'+a+')');
-  const x = left + W*(mobile ? .56 : w < 980 ? .695 : .736);
-  const y = H*(mobile ? .33 : .37), radius = mobile ? W*.25 : W*.11;
+  // Centre the existing cutout on the portrait when the frame changes size.
+  const frame = hero.querySelector('.portrait img').getBoundingClientRect();
+  const origin = c.getBoundingClientRect();
+  const x = frame.left - origin.left + frame.width*.43;
+  const y = frame.top - origin.top + frame.width*.29, radius = frame.width*.25;
   mask = ctx.createRadialGradient(x,y,radius*.34,x,y,radius);
   mask.addColorStop(0,'rgba(0,0,0,.97)');
   mask.addColorStop(1,'transparent');
